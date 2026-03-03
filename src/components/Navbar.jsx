@@ -8,7 +8,7 @@ const navLinks = [
     { href: '#gallery', label: 'Galería' },
 ]
 
-import logoImg from '../img/logo/29e760ed-e1d4-4a3e-afff-2e1ab2a25cfc.jpeg'
+import logoImg from '../img/logo/f16caf8a-e0ba-48dc-8658-e4a4242b7976.jpeg'
 
 export default function Navbar({ menuOpen, setMenuOpen }) {
     const [scrolled, setScrolled] = useState(false)
