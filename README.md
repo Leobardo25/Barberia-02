@@ -1,1 +1,2 @@
-# Barberia-01
+# Barberia-02
+Local Barber - Purple Theme Edition
