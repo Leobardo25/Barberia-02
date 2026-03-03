@@ -16,10 +16,10 @@
  * ========================================
  */
 :root {
-  --primary: #B8860B;
-  --accent: #D4AF37;
-  --accent-light: #E8D48B;
-  --dark: #0F0F0F;
+  --primary: #4B0082;
+  --accent: #8A2BE2;
+  --accent-light: #a855f7;
+  --dark: #1a1a2e;
 }
 
 html {
@@ -86,13 +86,13 @@ body {
 
   0%,
   100% {
-    box-shadow: 0 0 15px 3px rgba(212, 175, 55, 0.4),
-      0 0 30px 6px rgba(184, 134, 11, 0.2);
+    box-shadow: 0 0 15px 3px rgba(138, 43, 226, 0.4),
+      0 0 30px 6px rgba(75, 0, 130, 0.2);
   }
 
   50% {
-    box-shadow: 0 0 20px 6px rgba(212, 175, 55, 0.6),
-      0 0 40px 10px rgba(184, 134, 11, 0.3);
+    box-shadow: 0 0 20px 6px rgba(138, 43, 226, 0.6),
+      0 0 40px 10px rgba(75, 0, 130, 0.3);
   }
 }
 

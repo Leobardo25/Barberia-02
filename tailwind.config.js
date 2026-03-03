@@ -30,11 +30,11 @@
 
 // ⬇️ CHANGE THESE TO SWITCH THE ENTIRE THEME ⬇️
 const THEME = {
-    primary: '#B8860B',       // Dark gold
-    accent: '#D4AF37',        // Gold vibrante
-    soft: '#E6E6FA',          // Fondo claro (lavender) original
-    softAlt: '#F3F0FF',       // Fondo claro alternativo
-    dark: '#000000',          // Negro puro absoluto (Hero, Footer)
+    primary: '#4B0082',       // Deep base color (navbar bg, dark accents)
+    accent: '#8A2BE2',        // Vibrant accent (buttons, highlights, gradients)
+    soft: '#E6E6FA',          // Light background sections
+    softAlt: '#F3F0FF',       // Even lighter background variant
+    dark: '#1a1a2e',          // Dark backgrounds (hero, footer, pricing)
 }
 
 export default {

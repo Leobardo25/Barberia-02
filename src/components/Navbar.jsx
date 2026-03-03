@@ -42,10 +42,10 @@ export default function Navbar({ menuOpen, setMenuOpen }) {
                         {/* Logo */}
                         <a href="#" className="flex items-center gap-3 group">
                             <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-electric-purple/30 shadow-lg shadow-electric-purple/20 group-hover:shadow-electric-purple/40 transition-shadow duration-300">
-                                <img src={logoImg} alt="Chamo Barber Studio Logo" className="w-full h-full object-cover" />
+                                <img src={logoImg} alt="Local Barber Logo" className="w-full h-full object-cover" />
                             </div>
                             <span className="font-display font-bold text-xl tracking-tight animate-gradient-text uppercase">
-                                CHAMO BS
+                                LOCAL BARBER
                             </span>
                         </a>
 
@@ -94,10 +94,10 @@ export default function Navbar({ menuOpen, setMenuOpen }) {
                     <div className="flex items-center justify-between px-4 h-20 border-b border-white/5">
                         <a href="#" onClick={() => setMenuOpen(false)} className="flex items-center gap-3">
                             <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-electric-purple/30 shadow-lg shadow-electric-purple/20">
-                                <img src={logoImg} alt="Chamo Barber Studio Logo" className="w-full h-full object-cover" />
+                                <img src={logoImg} alt="Local Barber Logo" className="w-full h-full object-cover" />
                             </div>
                             <span className="font-display font-bold text-xl tracking-tight animate-gradient-text uppercase">
-                                CHAMO BS
+                                LOCAL BARBER
                             </span>
                         </a>
                         <button
